@@ -75,7 +75,7 @@ NASA PCoE **Randomized Battery Usage Data Set** (B. Bole, C. Kulkarni, M. Daigle
 
 See `results/REPORT.md`, `results/playbooks/` and `results/plots/`.
 
-## Limitations / honest scope
+## Limitations / scope
 
 - Lab 18650 cells (about 2 Ah), not Megapack; 4 cells per group; no fault labels or site, firmware or HVAC metadata.
 - Pulse resistance is a proxy (voltage step at the first sample of a 1 A pulse after a 20-minute rest at about 4.19 V); its absolute level differs by test group, so I compare growth, not level.
