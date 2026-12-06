@@ -1,0 +1,29 @@
+cell,part,n_steps,n_samples,temp_sentinel_samples,temp_sentinel_frac,steps_with_temp_sentinel,volt_out_of_range_samples,current_out_of_range_samples,nonmonotonic_time_samples,intra_step_gaps,type_label_mismatch_steps,comment_label_mismatch_steps,single_sample_steps,inter_step_gaps,inter_step_gap_hours,time_coverage_frac,sign_check_D_steps_positive_raw,sampling_dt_values_s,procedure
+RW1,3,17065,2958840,0,0.0,0,0,0,25,0,1,1,88,50,199.14299722222228,0.9461478482591512,1.0,"1.0,10.0",Uniform random walk discharge at room temperature with variable recharge duration
+RW2,3,16987,2895644,2622024,0.9055063398677462,14929,0,0,16,0,4,4,32,52,193.92947222222168,0.9475276738213859,1.0,"1.0,10.0",Uniform random walk discharge at room temperature with variable recharge duration
+RW3,2,12826,3005994,2205656,0.7337526289140963,9179,0,0,6,0,0,0,28,26,81.67133055555463,0.978283130691254,1.0,"1.0,10.0",Uniform random walk discharge at room temperature
+RW4,2,10953,2752836,0,0.0,0,0,0,11,0,0,0,17,23,88.39076944444503,0.9765050829633386,1.0,"1.0,10.0",Uniform random walk discharge at room temperature
+RW5,2,11616,2857789,0,0.0,0,0,0,9,0,0,0,20,26,96.01685833333335,0.9744816792102501,1.0,"1.0,10.0",Uniform random walk discharge at room temperature
+RW6,2,7111,1755264,0,0.0,0,0,0,3,0,0,0,36,14,49.64107500000042,0.978903644525819,1.0,"1.0,10.0",Uniform random walk discharge at room temperature
+RW7,3,17277,2944002,0,0.0,0,0,0,12,0,1,1,42,49,204.25032222222308,0.9447262783461131,1.0,"1.0,10.0",Uniform random walk discharge at room temperature with variable recharge duration
+RW8,3,16302,2801637,0,0.0,0,0,0,16,0,5,5,37,50,233.1685277777791,0.936927304724797,1.0,"1.0,10.0",Uniform random walk discharge at room temperature with variable recharge duration
+RW9,1,113578,8532073,0,0.0,0,26,0,1715,0,0,0,8600,84,489.071063888892,0.8612951520057429,1.0,"1.0,10.0",Uniform random walk charge and discharge at room temperature
+RW10,1,110818,8596025,0,0.0,0,8,0,1777,0,0,0,7740,85,506.5237222222229,0.8564811314513977,1.0,"1.0,10.0",Uniform random walk charge and discharge at room temperature
+RW11,1,109389,8664510,0,0.0,0,28,0,1653,0,0,0,7752,84,485.4250611111125,0.8624285835351365,1.0,"1.0,10.0",Uniform random walk charge and discharge at room temperature
+RW12,1,110013,8638882,0,0.0,0,468,0,3590,0,0,0,10405,80,510.02463888889235,0.8555519268504586,1.0,"1.0,10.0",Uniform random walk charge and discharge at room temperature
+RW13,7,56049,2058466,0,0.0,0,0,0,8,0,0,0,48,25,145.66999999999948,0.9701350038523336,1.0,"1.0,10.0,30.0,60.0",Skewed low random walk discharge at room temperature
+RW14,7,45868,1731073,0,0.0,0,0,0,11,0,0,0,41,26,146.62628888888867,0.9699507524015144,1.0,"1.0,10.0,30.0,60.0",Skewed low random walk discharge at room temperature
+RW15,7,47720,1790880,0,0.0,0,0,0,7,0,0,0,32,26,143.54710277777883,0.9705751479370395,1.0,"1.0,10.0,30.0,60.0",Skewed low random walk discharge at room temperature
+RW16,7,42366,1563555,0,0.0,0,0,0,5,0,0,0,25,20,1043.9632916666665,0.7864876305373425,1.0,"1.0,10.0,30.0,60.0",Skewed low random walk discharge at room temperature
+RW17,5,30912,1276444,0,0.0,0,0,0,1838,0,0,444,47,124,375.60678611111143,0.9214697291409465,1.0,"1.0,10.0,30.0,60.0",Skewed high random walk discharge at room temperature
+RW18,5,31877,1298508,217240,0.16729970088748009,5646,0,0,7,0,0,528,29,130,371.5069777777778,0.9224356667715085,1.0,"1.0,10.0,30.0,60.0",Skewed high random walk discharge at room temperature
+RW19,5,33877,1350773,0,0.0,0,0,0,9,0,0,495,33,122,398.13037500000144,0.9169958696551893,1.0,"1.0,10.0,30.0,60.0",Skewed high random walk discharge at room temperature
+RW20,5,29018,1222375,0,0.0,0,0,0,12,0,0,0,33,32,157.62553611111275,0.967274513568062,1.0,"1.0,10.0,30.0,60.0",Skewed high random walk discharge at room temperature
+RW21,6,42700,1494692,0,0.0,0,0,0,12,0,0,0,91,11,23.26788333333319,0.9900600187775132,1.0,"1.0,10.0,30.0,60.0",Skewed low random walk discharge at 40 degrees C
+RW22,6,39540,1389063,0,0.0,0,0,0,6,0,0,0,73,10,23.916455555555707,0.9897963739660055,1.0,"1.0,10.0,30.0,60.0",Skewed low random walk discharge at 40 degrees C
+RW23,6,41694,1463058,0,0.0,0,0,0,6,0,0,0,97,11,23.069883333332935,0.9901353073432473,1.0,"1.0,10.0,30.0,60.0",Skewed low random walk discharge at 40 degrees C
+RW24,6,40384,1421691,0,0.0,0,0,0,4,0,0,0,137,11,22.420108333333555,0.9904232125432826,1.0,"1.0,10.0,30.0,60.0",Skewed low random walk discharge at 40 degrees C
+RW25,4,20508,806283,0,0.0,0,0,0,14,0,0,0,129,13,28.912641666666367,0.9877469335579407,1.0,"1.0,10.0,30.0,60.0",Skewed high random walk discharge at 40 degrees C
+RW26,4,16666,697936,0,0.0,0,0,0,21,0,0,0,175,14,26.769019444444346,0.988660362316565,1.0,"1.0,10.0,30.0,60.0",Skewed high random walk discharge at 40 degrees C
+RW27,4,23659,905559,0,0.0,0,0,0,9,0,0,0,137,12,26.45655277777845,0.9887734256988452,1.0,"1.0,10.0,30.0,60.0",Skewed high random walk discharge at 40 degrees C
+RW28,4,21121,826968,0,0.0,0,0,0,15,0,0,0,119,12,26.10820833333352,0.9889245260928581,1.0,"1.0,10.0,30.0,60.0",Skewed high random walk discharge at 40 degrees C

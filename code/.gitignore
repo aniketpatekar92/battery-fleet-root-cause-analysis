@@ -1,0 +1,13 @@
+# raw data lives outside the repo (../rca-data)
+rca-data/
+*.zip
+*.mat
+*.Rda
+# generated outputs (re-create with: python -m fleetrca.cli run-all)
+results/steps/
+results/*.csv
+results/*.json
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/

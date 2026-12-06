@@ -1,0 +1,11 @@
+cell,part,issue,value,detail
+RW1,3,step label disagrees with measured current,1.0,1 steps; 0 reference discharges recovered by signature
+RW2,3,temperature sentinel / dropout,0.9055063398677462,"2,622,024 samples (90.6%) outside (-40.0, 100.0) degC in 14,929 steps"
+RW2,3,step label disagrees with measured current,4.0,4 steps; 0 reference discharges recovered by signature
+RW3,2,temperature sentinel / dropout,0.7337526289140963,"2,205,656 samples (73.4%) outside (-40.0, 100.0) degC in 9,179 steps"
+RW7,3,step label disagrees with measured current,1.0,1 steps; 0 reference discharges recovered by signature
+RW8,3,step label disagrees with measured current,5.0,5 steps; 0 reference discharges recovered by signature
+RW17,5,step label disagrees with measured current,444.0,444 steps; 1 reference discharges recovered by signature
+RW18,5,temperature sentinel / dropout,0.16729970088748,"217,240 samples (16.7%) outside (-40.0, 100.0) degC in 5,646 steps"
+RW18,5,step label disagrees with measured current,528.0,528 steps; 1 reference discharges recovered by signature
+RW19,5,step label disagrees with measured current,495.0,495 steps; 1 reference discharges recovered by signature

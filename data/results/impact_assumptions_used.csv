@@ -1,0 +1,12 @@
+name,value,low,high,unit,note
+num_sites,500.0,,,sites,ASSUMPTION. Size of the fleet to scale to.  # FILL: real fleet count
+site_energy_mwh,100.0,,,MWh,ASSUMPTION. Usable energy per site (e.g. a 25 MW / 4 h site).  # FILL: real site rating
+site_power_mw,25.0,,,MW,ASSUMPTION. Site power rating.  # FILL
+affected_site_fraction,0.1,,,fraction,ASSUMPTION. Share of sites operated like the worst cohort.  # FILL: from fleet duty-cycle data
+efc_per_year,365.0,,,EFC/yr,ASSUMPTION. ~1 equivalent full cycle per day (daily arbitrage).  # FILL
+lab_to_field_fade_scale,0.5,,,x,"ASSUMPTION. Field cells (LFP/NMC, managed SOC window, active thermal control) fade slower per EFC than these unmanaged lab 18650s cycled 4.2-3.2 V. 0.5 = half.  # FILL: from field data"
+value_usd_per_mwh,60.0,30.0,120.0,$/MWh,ASSUMPTION. Value of one MWh of lost dispatchable energy (arbitrage spread / capacity value).  # FILL
+sensor_fault_rate_per_site_year,,,,events/site/yr,"DERIVED from the lab data at run time: share of cells with a temperature-sentinel fault (a lab proxy, not a field failure rate).  # FILL: from field fault logs"
+derate_hours_per_sensor_event,48.0,,,h,ASSUMPTION. Time a site runs derated until a technician replaces the sensor.  # FILL: real MTTR
+derate_fraction,0.25,,,fraction,ASSUMPTION. Share of site power held back while thermal protection is blind.  # FILL
+dispatch_hours_per_day,4.0,,,h/day,ASSUMPTION. Hours per day the site actually dispatches (lost output only counts then).  # FILL

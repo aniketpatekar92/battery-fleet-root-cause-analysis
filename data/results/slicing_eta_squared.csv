@@ -1,0 +1,22 @@
+scope,metric,factor,eta_sq
+all 28 cells (parts 1-7),loss_pct_at_ref_efc,ambient,0.01874790672951636
+all 28 cells (parts 1-7),loss_pct_at_ref_efc,load,0.1542017912709888
+all 28 cells (parts 1-7),loss_pct_at_ref_efc,charge,0.4592907137977843
+all 28 cells (parts 1-7),loss_pct_at_ref_efc,part,0.7146274318224267
+all 28 cells (parts 1-7),r_growth_pct_at_ref_efc,ambient,0.021934008942201058
+all 28 cells (parts 1-7),r_growth_pct_at_ref_efc,load,0.13526143600049273
+all 28 cells (parts 1-7),r_growth_pct_at_ref_efc,charge,0.10262834866105595
+all 28 cells (parts 1-7),r_growth_pct_at_ref_efc,part,0.3352318377404005
+all 28 cells (parts 1-7),dT_per_A2,ambient,0.07149154332560503
+all 28 cells (parts 1-7),dT_per_A2,load,0.7342977222017313
+all 28 cells (parts 1-7),dT_per_A2,charge,0.5999251261064349
+all 28 cells (parts 1-7),dT_per_A2,part,0.9677640195269506
+"2x2 design, parts 4-7 (16 cells)",loss_pct_at_ref_efc,ambient,0.332599961292291
+"2x2 design, parts 4-7 (16 cells)",loss_pct_at_ref_efc,load,0.20474179486102084
+"2x2 design, parts 4-7 (16 cells)",loss_pct_at_ref_efc,part,0.6887956792174114
+"2x2 design, parts 4-7 (16 cells)",r_growth_pct_at_ref_efc,ambient,0.5315346803998274
+"2x2 design, parts 4-7 (16 cells)",r_growth_pct_at_ref_efc,load,0.005947966248577626
+"2x2 design, parts 4-7 (16 cells)",r_growth_pct_at_ref_efc,part,0.5858330108384092
+"2x2 design, parts 4-7 (16 cells)",dT_per_A2,ambient,0.09722531348342824
+"2x2 design, parts 4-7 (16 cells)",dT_per_A2,load,0.7961791094083894
+"2x2 design, parts 4-7 (16 cells)",dT_per_A2,part,0.9411996543110236

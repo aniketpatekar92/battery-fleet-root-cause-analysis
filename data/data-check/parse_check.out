@@ -1,0 +1,31 @@
+RW1   steps= 17065 samples=  2958840 T=[17.1,44.7] refdis= 48 cap0=2.00 capN=1.17 part=Battery_Uniform_Distribution
+RW2   steps= 16987 samples=  2895644 T=[-4093.9,44.2] refdis= 52 cap0=1.99 capN=1.15 part=Battery_Uniform_Distribution
+RW3   steps= 12826 samples=  3005994 T=[-4094.1,40.5] refdis= 44 cap0=2.01 capN=1.06 part=Battery_Uniform_Distribution
+RW4   steps= 10953 samples=  2752836 T=[16.5,40.7] refdis= 38 cap0=1.98 capN=1.13 part=Battery_Uniform_Distribution
+RW5   steps= 11616 samples=  2857789 T=[18.2,43.1] refdis= 42 cap0=1.97 capN=1.13 part=Battery_Uniform_Distribution
+RW6   steps=  7111 samples=  1755264 T=[18.3,48.1] refdis= 22 cap0=1.93 capN=1.31 part=Battery_Uniform_Distribution
+RW7   steps= 17277 samples=  2944002 T=[18.9,51.0] refdis= 49 cap0=2.00 capN=1.04 part=Battery_Uniform_Distribution
+RW8   steps= 16302 samples=  2801637 T=[18.7,48.8] refdis= 48 cap0=1.99 capN=1.07 part=Battery_Uniform_Distribution
+RW9   steps=113578 samples=  8532073 T=[18.9,46.6] refdis= 80 cap0=2.10 capN=0.75 part=Battery_Uniform_Distribution
+RW10  steps=110818 samples=  8596025 T=[18.7,45.6] refdis= 77 cap0=2.10 capN=0.84 part=Battery_Uniform_Distribution
+RW11  steps=109389 samples=  8664510 T=[17.2,38.7] refdis= 77 cap0=2.09 capN=0.95 part=Battery_Uniform_Distribution
+RW12  steps=110013 samples=  8638882 T=[17.4,38.8] refdis= 76 cap0=2.09 capN=1.09 part=Battery_Uniform_Distribution
+RW13  steps= 56049 samples=  2058466 T=[15.5,45.6] refdis= 23 cap0=2.13 capN=1.09 part=RW_Skewed_Low_Room_Temp_Data
+RW14  steps= 45868 samples=  1731073 T=[15.5,45.0] refdis= 24 cap0=2.12 capN=0.88 part=RW_Skewed_Low_Room_Temp_Data
+RW15  steps= 47720 samples=  1790880 T=[15.5,46.1] refdis= 24 cap0=2.12 capN=0.94 part=RW_Skewed_Low_Room_Temp_Data
+RW16  steps= 42366 samples=  1563555 T=[15.5,44.4] refdis= 19 cap0=2.11 capN=0.95 part=RW_Skewed_Low_Room_Temp_Data
+RW17  steps= 30912 samples=  1276444 T=[15.7,52.0] refdis= 29 cap0=2.13 capN=1.10 part=RW_Skewed_High_Room_Temp_Dat
+RW18  steps= 31877 samples=  1298508 T=[-4099.4,52.2] refdis= 28 cap0=2.12 capN=1.12 part=RW_Skewed_High_Room_Temp_Dat
+RW19  steps= 33877 samples=  1350773 T=[15.8,52.0] refdis= 27 cap0=2.13 capN=1.07 part=RW_Skewed_High_Room_Temp_Dat
+RW20  steps= 29018 samples=  1222375 T=[15.8,55.9] refdis= 29 cap0=2.13 capN=1.07 part=RW_Skewed_High_Room_Temp_Dat
+RW21  steps= 42700 samples=  1494692 T=[32.7,59.0] refdis= 11 cap0=2.14 capN=1.65 part=RW_Skewed_Low_40C_DataSet_2P
+ comments: {'charge (after random walk discharge)': 523, 'rest prior reference discharge': 11, 'reference discharge': 11, 'rest post reference discharge': 11, 'reference charge': 11, 'rest post reference charge': 11, 'reference power discharge': 11, 'rest post reference power discharge': 11, 'pulsed load (rest)': 131, 'pulsed load (discharge)': 131, 'rest post pulsed load': 11, 'rest post random walk discharge': 513, 'rest (random walk)': 20657, 'discharge (random walk)': 20657}
+ fields: ['comment', 'type', 'time', 'relativeTime', 'voltage', 'current', 'temperature', 'date']
+ proc: Skewed low random walk discharge at 40 degrees C
+RW22  steps= 39540 samples=  1389063 T=[35.8,59.8] refdis= 10 cap0=2.13 capN=1.42 part=RW_Skewed_Low_40C_DataSet_2P
+RW23  steps= 41694 samples=  1463058 T=[32.9,58.6] refdis= 11 cap0=2.14 capN=1.58 part=RW_Skewed_Low_40C_DataSet_2P
+RW24  steps= 40384 samples=  1421691 T=[33.5,57.9] refdis= 11 cap0=2.14 capN=1.67 part=RW_Skewed_Low_40C_DataSet_2P
+RW25  steps= 20508 samples=   806283 T=[33.3,58.4] refdis= 13 cap0=2.13 capN=1.67 part=RW_Skewed_High_40C_DataSet_2
+RW26  steps= 16666 samples=   697936 T=[35.3,58.7] refdis= 14 cap0=2.15 capN=1.81 part=RW_Skewed_High_40C_DataSet_2
+RW27  steps= 23659 samples=   905559 T=[34.0,56.1] refdis= 12 cap0=2.13 capN=1.75 part=RW_Skewed_High_40C_DataSet_2
+RW28  steps= 21121 samples=   826968 T=[34.2,55.6] refdis= 12 cap0=2.13 capN=1.75 part=RW_Skewed_High_40C_DataSet_2

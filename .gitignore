@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+.venv/
+venv/
+.env
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+build/
+dist/
+
+# Raw NASA dataset (downloaded locally; not committed)
+# Default path is rca-data/ next to code/ (see code/fleetrca/config.py).
+rca-data/
+*.zip
+*.mat
+*.Rda
+
+# Generated pipeline outputs if the pipeline is rerun
+# (committed results live under data/results/; step tables are rebuilt from raw data)
+results/steps/
+code/results/

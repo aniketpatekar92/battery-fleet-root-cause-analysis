@@ -1,0 +1,54 @@
+[   0.0s] download
+  part 1: already downloaded (446,404,182 bytes)
+  part 2: already downloaded (120,125,009 bytes)
+  part 3: already downloaded (140,923,718 bytes)
+  part 4: already downloaded (59,243,451 bytes)
+  part 5: already downloaded (89,847,431 bytes)
+  part 6: already downloaded (94,436,415 bytes)
+  part 7: already downloaded (114,796,907 bytes)
+  28 .mat files under <workspace>/rca-data/unzipped
+[   0.0s] ingest
+  ingested RW1   steps=  17065 samples=  2958840 temp_masked=0.0% comment_mismatch=1
+  ingested RW2   steps=  16987 samples=  2895644 temp_masked=90.6% comment_mismatch=4
+  ingested RW3   steps=  12826 samples=  3005994 temp_masked=73.4% comment_mismatch=0
+  ingested RW4   steps=  10953 samples=  2752836 temp_masked=0.0% comment_mismatch=0
+  ingested RW5   steps=  11616 samples=  2857789 temp_masked=0.0% comment_mismatch=0
+  ingested RW6   steps=   7111 samples=  1755264 temp_masked=0.0% comment_mismatch=0
+  ingested RW7   steps=  17277 samples=  2944002 temp_masked=0.0% comment_mismatch=1
+  ingested RW8   steps=  16302 samples=  2801637 temp_masked=0.0% comment_mismatch=5
+  ingested RW9   steps= 113578 samples=  8532073 temp_masked=0.0% comment_mismatch=0
+  ingested RW10  steps= 110818 samples=  8596025 temp_masked=0.0% comment_mismatch=0
+  ingested RW11  steps= 109389 samples=  8664510 temp_masked=0.0% comment_mismatch=0
+  ingested RW12  steps= 110013 samples=  8638882 temp_masked=0.0% comment_mismatch=0
+  ingested RW13  steps=  56049 samples=  2058466 temp_masked=0.0% comment_mismatch=0
+  ingested RW14  steps=  45868 samples=  1731073 temp_masked=0.0% comment_mismatch=0
+  ingested RW15  steps=  47720 samples=  1790880 temp_masked=0.0% comment_mismatch=0
+  ingested RW16  steps=  42366 samples=  1563555 temp_masked=0.0% comment_mismatch=0
+  ingested RW17  steps=  30912 samples=  1276444 temp_masked=0.0% comment_mismatch=444
+  ingested RW18  steps=  31877 samples=  1298508 temp_masked=16.7% comment_mismatch=528
+  ingested RW19  steps=  33877 samples=  1350773 temp_masked=0.0% comment_mismatch=495
+  ingested RW20  steps=  29018 samples=  1222375 temp_masked=0.0% comment_mismatch=0
+  ingested RW21  steps=  42700 samples=  1494692 temp_masked=0.0% comment_mismatch=0
+  ingested RW22  steps=  39540 samples=  1389063 temp_masked=0.0% comment_mismatch=0
+  ingested RW23  steps=  41694 samples=  1463058 temp_masked=0.0% comment_mismatch=0
+  ingested RW24  steps=  40384 samples=  1421691 temp_masked=0.0% comment_mismatch=0
+  ingested RW25  steps=  20508 samples=   806283 temp_masked=0.0% comment_mismatch=0
+  ingested RW26  steps=  16666 samples=   697936 temp_masked=0.0% comment_mismatch=0
+  ingested RW27  steps=  23659 samples=   905559 temp_masked=0.0% comment_mismatch=0
+  ingested RW28  steps=  21121 samples=   826968 temp_masked=0.0% comment_mismatch=0
+  28 cells, 77,700,820 samples
+[  61.2s] features
+  features for 28 cells
+[  71.5s] detect
+  alerts: 1, watch: 10, data-quality findings: 10
+[  84.8s] diagnose
+  17 findings
+[  84.8s] impact
+  ILLUSTRATIVE base case: $3,366,142 in year 1 (see impact_scenarios.csv)
+[  84.8s] report
+  report: <workspace>/battery-fleet-rca-project/results/REPORT.md  playbooks: 17
+[  86.3s] done. Outputs in <workspace>/battery-fleet-rca-project/results
+
+real	1m26.581s
+user	3m20.443s
+sys	0m5.776s

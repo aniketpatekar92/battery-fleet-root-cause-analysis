@@ -1,0 +1,442 @@
+[
+  {
+    "scope":"RW18",
+    "kind":"instrumentation",
+    "level":"alert",
+    "branch":"B0 impossible readings -> instrumentation",
+    "cause":"Temperature channel dropout: logger writes a ~-4094 degC sentinel (likely an open thermistor \/ ADC full-scale code)",
+    "confidence":"high",
+    "evidence":[
+      "217,240 samples (16.7%) outside (-40.0, 100.0) degC in 5,646 steps"
+    ],
+    "cannot_rule_out":[
+      "genuine sensor failure vs logger configuration"
+    ],
+    "next_checks":[
+      "Check thermistor wiring\/connector on this channel",
+      "Confirm sentinel code with the DAQ vendor",
+      "Thermal protection is blind while this persists: treat as a safety item"
+    ],
+    "pattern":"instrumentation",
+    "metrics":{
+      "masked_frac":0.1672997009
+    }
+  },
+  {
+    "scope":"RW2",
+    "kind":"instrumentation",
+    "level":"alert",
+    "branch":"B0 impossible readings -> instrumentation",
+    "cause":"Temperature channel dropout: logger writes a ~-4094 degC sentinel (likely an open thermistor \/ ADC full-scale code)",
+    "confidence":"high",
+    "evidence":[
+      "2,622,024 samples (90.6%) outside (-40.0, 100.0) degC in 14,929 steps"
+    ],
+    "cannot_rule_out":[
+      "genuine sensor failure vs logger configuration"
+    ],
+    "next_checks":[
+      "Check thermistor wiring\/connector on this channel",
+      "Confirm sentinel code with the DAQ vendor",
+      "Thermal protection is blind while this persists: treat as a safety item"
+    ],
+    "pattern":"instrumentation",
+    "metrics":{
+      "masked_frac":0.9055063399
+    }
+  },
+  {
+    "scope":"RW3",
+    "kind":"instrumentation",
+    "level":"alert",
+    "branch":"B0 impossible readings -> instrumentation",
+    "cause":"Temperature channel dropout: logger writes a ~-4094 degC sentinel (likely an open thermistor \/ ADC full-scale code)",
+    "confidence":"high",
+    "evidence":[
+      "2,205,656 samples (73.4%) outside (-40.0, 100.0) degC in 9,179 steps"
+    ],
+    "cannot_rule_out":[
+      "genuine sensor failure vs logger configuration"
+    ],
+    "next_checks":[
+      "Check thermistor wiring\/connector on this channel",
+      "Confirm sentinel code with the DAQ vendor",
+      "Thermal protection is blind while this persists: treat as a safety item"
+    ],
+    "pattern":"instrumentation",
+    "metrics":{
+      "masked_frac":0.7337526289
+    }
+  },
+  {
+    "scope":"RW1",
+    "kind":"cell",
+    "level":"alert",
+    "branch":"B1 resistance falls with age",
+    "cause":"Measurement path, not cell aging: elevated initial contact\/connection resistance that settled",
+    "confidence":"medium",
+    "evidence":[
+      "Pulse-resistance growth at 200 EFC: -17.06 % (fleet median 6.88, cohort-peers median 8.38; fleet z -5.8, peer z -7.4)",
+      "Initial pulse R 128.9 mOhm vs cohort-peer median 94.6 mOhm",
+      "Largest train-to-train R change 17.9% near 69 EFC"
+    ],
+    "cannot_rule_out":[
+      "break-in\/formation effect in the cell",
+      "different fixture or probe position for this channel"
+    ],
+    "next_checks":[
+      "Inspect cell holder \/ tab contact and torque on this channel",
+      "Repeat the pulse test after re-seating",
+      "Compare 4-wire sense vs force voltage if available"
+    ],
+    "pattern":"one-off (vs own cohort)",
+    "metrics":{
+      "loss_pct_at_ref_efc":12.5580695161,
+      "r_growth_pct":-17.062908631,
+      "r_start_mohm":128.8711288711,
+      "dT_per_A2":1.1973751576,
+      "r_max_abs_step_pct":17.9466103517
+    }
+  },
+  {
+    "scope":"P7 skew-low, room",
+    "kind":"cohort",
+    "level":"watch",
+    "branch":"B7 cohort pattern -> operating condition",
+    "cause":"Shared operating condition of this cohort drives faster fade (usage\/duty, not a defective cell)",
+    "confidence":"medium",
+    "evidence":[
+      "P7 skew-low, room: median capacity loss 22.0% at 200 EFC vs fleet median 16.3%",
+      "Cells in this cohort on the watch\/alert list: RW14, RW15, RW16",
+      "2x2 slice (parts 4-7), median loss at 200 EFC: 40C 14.8%, room 17.5% | skew-high 15.5%, skew-low 17.8%",
+      "Calendar-time check: Spearman(days to 200 EFC, loss) = 0.41 for all 28 cells but 0.07 without part 1, so calendar time alone does not explain the ranking",
+      "Charge pattern matters: part 1 (random-walk charge AND discharge, no full CC-CV charges) has the lowest loss (9.9%); charge mode explains eta^2 = 0.46 of loss variance across 28 cells",
+      "Largest explained share of loss variance in the 2x2 design: ambient (eta^2 = 0.33)"
+    ],
+    "cannot_rule_out":[
+      "capacity measured at the test ambient (40C cells read higher capacity)",
+      "only 4 cells per cohort",
+      "different calendar time: 40C cohorts reached 200 EFC in fewer days"
+    ],
+    "next_checks":[
+      "Compare duty-cycle statistics (RMS current, rest time, depth) across cohorts",
+      "Run a controlled A\/B on dispatch or charge policy"
+    ],
+    "pattern":"cohort pattern",
+    "metrics":{
+      "loss_pct_at_200efc":21.992800835,
+      "fleet_median":16.2852379067,
+      "part":7
+    }
+  },
+  {
+    "scope":"RW14",
+    "kind":"cell",
+    "level":"watch",
+    "branch":"B6 resistance up, capacity normal",
+    "cause":"Early impedance rise (power fade precedes energy fade)",
+    "confidence":"low",
+    "evidence":[
+      "Pulse-resistance growth at 200 EFC: 16.81 % (fleet median 6.88, cohort-peers median 14.49; fleet z 2.4, peer z 0.7)"
+    ],
+    "cannot_rule_out":[
+      "measurement scatter (pulse R is noisy at +\/-10%)"
+    ],
+    "next_checks":[
+      "Watch: re-test at next reference check"
+    ],
+    "pattern":"cohort pattern",
+    "metrics":{
+      "loss_pct_at_ref_efc":21.8189399162,
+      "r_growth_pct":16.8052137072,
+      "r_start_mohm":81.592039801,
+      "dT_per_A2":0.7682668802,
+      "r_max_abs_step_pct":9.5680699836
+    }
+  },
+  {
+    "scope":"RW15",
+    "kind":"cell",
+    "level":"watch",
+    "branch":"B5 capacity loss + resistance growth",
+    "cause":"Impedance-driven aging (SEI growth \/ loss of active material)",
+    "confidence":"medium",
+    "evidence":[
+      "Capacity loss at 200 EFC: 23.47 % (fleet median 16.29, cohort-peers median 21.82; fleet z 2.6, peer z 0.7)",
+      "Pulse-resistance growth at 200 EFC: 18.65 % (fleet median 6.88, cohort-peers median 14.49; fleet z 2.8, peer z 1.2)"
+    ],
+    "cannot_rule_out":[
+      "electrolyte dry-out",
+      "lithium plating"
+    ],
+    "next_checks":[
+      "Trend R at fixed SOC and temperature",
+      "Teardown sample if available"
+    ],
+    "pattern":"cohort pattern",
+    "metrics":{
+      "loss_pct_at_ref_efc":23.4676684681,
+      "r_growth_pct":18.6455274644,
+      "r_start_mohm":80.7577268195,
+      "dT_per_A2":0.9267737391,
+      "r_max_abs_step_pct":7.4468085106
+    }
+  },
+  {
+    "scope":"RW16",
+    "kind":"cell",
+    "level":"watch",
+    "branch":"B4 capacity loss, resistance flat",
+    "cause":"Loss of lithium inventory (side reactions consuming cyclable lithium)",
+    "confidence":"medium",
+    "evidence":[
+      "Capacity loss at 200 EFC: 22.17 % (fleet median 16.29, cohort-peers median 21.82; fleet z 2.1, peer z 0.1)",
+      "Pulse-resistance growth at 200 EFC: 12.84 % (fleet median 6.88, cohort-peers median 16.81; fleet z 1.4, peer z -1.1)"
+    ],
+    "cannot_rule_out":[
+      "capacity-measurement drift (check reference test conditions)"
+    ],
+    "next_checks":[
+      "Compare duty (RMS current, depth, rest time) with peers",
+      "Check time at high SOC \/ high temperature"
+    ],
+    "pattern":"cohort pattern",
+    "metrics":{
+      "loss_pct_at_ref_efc":22.1666617538,
+      "r_growth_pct":12.8399627553,
+      "r_start_mohm":83.6653386454,
+      "dT_per_A2":1.0176198576,
+      "r_max_abs_step_pct":8.3827225327
+    }
+  },
+  {
+    "scope":"RW18",
+    "kind":"cell",
+    "level":"watch",
+    "branch":"B1 resistance falls with age",
+    "cause":"Measurement drift in the resistance path (contact, fixture or test temperature)",
+    "confidence":"low",
+    "evidence":[
+      "Pulse-resistance growth at 200 EFC: 5.73 % (fleet median 6.88, cohort-peers median 14.23; fleet z -0.3, peer z -2.5)",
+      "Initial pulse R 83.8 mOhm vs cohort-peer median 78.8 mOhm",
+      "Largest train-to-train R change 5.5% near 245 EFC"
+    ],
+    "cannot_rule_out":[
+      "break-in\/formation effect in the cell",
+      "different fixture or probe position for this channel"
+    ],
+    "next_checks":[
+      "Inspect cell holder \/ tab contact and torque on this channel",
+      "Repeat the pulse test after re-seating",
+      "Compare 4-wire sense vs force voltage if available"
+    ],
+    "pattern":"one-off (vs own cohort)",
+    "metrics":{
+      "loss_pct_at_ref_efc":17.2782191934,
+      "r_growth_pct":5.7287041862,
+      "r_start_mohm":83.8323353293,
+      "dT_per_A2":0.4479684156,
+      "r_max_abs_step_pct":5.450525152
+    }
+  },
+  {
+    "scope":"RW19",
+    "kind":"cell",
+    "level":"watch",
+    "branch":"B6 resistance up, capacity normal",
+    "cause":"Early impedance rise (power fade precedes energy fade); abrupt step suggests connection",
+    "confidence":"low",
+    "evidence":[
+      "Pulse-resistance growth at 200 EFC: 17.78 % (fleet median 6.88, cohort-peers median 12.70; fleet z 2.6, peer z 1.5)",
+      "Abrupt R change 18.7% near 396 EFC"
+    ],
+    "cannot_rule_out":[
+      "measurement scatter (pulse R is noisy at +\/-10%)"
+    ],
+    "next_checks":[
+      "Watch: re-test at next reference check"
+    ],
+    "pattern":"one-off (vs fleet)",
+    "metrics":{
+      "loss_pct_at_ref_efc":15.2285866681,
+      "r_growth_pct":17.7804697205,
+      "r_start_mohm":76.5357502518,
+      "dT_per_A2":0.4129336813,
+      "r_max_abs_step_pct":18.6878727634
+    }
+  },
+  {
+    "scope":"RW26",
+    "kind":"cell",
+    "level":"watch",
+    "branch":"B6 resistance up, capacity normal",
+    "cause":"Early impedance rise (power fade precedes energy fade)",
+    "confidence":"low",
+    "evidence":[
+      "Pulse-resistance growth at 200 EFC: 14.24 % (fleet median 6.88, cohort-peers median 4.56; fleet z 1.8, peer z 2.8)"
+    ],
+    "cannot_rule_out":[
+      "measurement scatter (pulse R is noisy at +\/-10%)"
+    ],
+    "next_checks":[
+      "Watch: re-test at next reference check"
+    ],
+    "pattern":"one-off (vs own cohort)",
+    "metrics":{
+      "loss_pct_at_ref_efc":14.876897926,
+      "r_growth_pct":14.2425047744,
+      "r_start_mohm":119.4029850746,
+      "dT_per_A2":0.5748524134,
+      "r_max_abs_step_pct":5.5856819785
+    }
+  },
+  {
+    "scope":"RW6",
+    "kind":"cell",
+    "level":"watch",
+    "branch":"B1 resistance falls with age",
+    "cause":"Measurement path, not cell aging: elevated initial contact\/connection resistance that settled",
+    "confidence":"medium",
+    "evidence":[
+      "Pulse-resistance growth at 200 EFC: -0.38 % (fleet median 6.88, cohort-peers median 8.05; fleet z -1.7, peer z -2.4)",
+      "Initial pulse R 108.5 mOhm vs cohort-peer median 89.9 mOhm",
+      "Largest train-to-train R change 13.6% near 38 EFC"
+    ],
+    "cannot_rule_out":[
+      "break-in\/formation effect in the cell",
+      "different fixture or probe position for this channel"
+    ],
+    "next_checks":[
+      "Inspect cell holder \/ tab contact and torque on this channel",
+      "Repeat the pulse test after re-seating",
+      "Compare 4-wire sense vs force voltage if available"
+    ],
+    "pattern":"one-off (vs own cohort)",
+    "metrics":{
+      "loss_pct_at_ref_efc":19.2042488077,
+      "r_growth_pct":-0.3806168579,
+      "r_start_mohm":108.4577114428,
+      "dT_per_A2":1.4626063252,
+      "r_max_abs_step_pct":13.5917826375
+    }
+  },
+  {
+    "scope":"RW7",
+    "kind":"cell",
+    "level":"watch",
+    "branch":"B6 resistance up, capacity normal",
+    "cause":"Early impedance rise (power fade precedes energy fade); abrupt step suggests connection",
+    "confidence":"low",
+    "evidence":[
+      "Pulse-resistance growth at 200 EFC: 16.83 % (fleet median 6.88, cohort-peers median 6.78; fleet z 2.4, peer z 2.9)",
+      "Abrupt R change 17.9% near 158 EFC"
+    ],
+    "cannot_rule_out":[
+      "measurement scatter (pulse R is noisy at +\/-10%)"
+    ],
+    "next_checks":[
+      "Watch: re-test at next reference check"
+    ],
+    "pattern":"one-off (vs own cohort)",
+    "metrics":{
+      "loss_pct_at_ref_efc":15.9328262049,
+      "r_growth_pct":16.832761997,
+      "r_start_mohm":88.3813306852,
+      "dT_per_A2":1.1937313448,
+      "r_max_abs_step_pct":17.9102228199
+    }
+  },
+  {
+    "scope":"RW8",
+    "kind":"cell",
+    "level":"watch",
+    "branch":"B4 capacity loss, resistance flat",
+    "cause":"Loss of lithium inventory (side reactions consuming cyclable lithium)",
+    "confidence":"medium",
+    "evidence":[
+      "Capacity loss at 200 EFC: 22.20 % (fleet median 16.29, cohort-peers median 15.93; fleet z 2.1, peer z 2.5)",
+      "Pulse-resistance growth at 200 EFC: 6.78 % (fleet median 6.88, cohort-peers median 8.38; fleet z -0.0, peer z -0.5)"
+    ],
+    "cannot_rule_out":[
+      "capacity-measurement drift (check reference test conditions)"
+    ],
+    "next_checks":[
+      "Compare duty (RMS current, depth, rest time) with peers",
+      "Check time at high SOC \/ high temperature"
+    ],
+    "pattern":"one-off (vs own cohort)",
+    "metrics":{
+      "loss_pct_at_ref_efc":22.197853576,
+      "r_growth_pct":6.7817524523,
+      "r_start_mohm":94.8103792415,
+      "dT_per_A2":1.0132772051,
+      "r_max_abs_step_pct":8.1138170974
+    }
+  },
+  {
+    "scope":"RW17",
+    "kind":"logging",
+    "level":"info",
+    "branch":"B0b labels disagree with measurement",
+    "cause":"Step comments are misaligned with the measured current (logging\/metadata defect)",
+    "confidence":"high",
+    "evidence":[
+      "444 steps; 1 reference discharges recovered by signature"
+    ],
+    "cannot_rule_out":[
+
+    ],
+    "next_checks":[
+      "Classify steps by measured signals, never by comment alone",
+      "Report to the data owner"
+    ],
+    "pattern":"logging",
+    "metrics":{
+      "mismatched_steps":444.0
+    }
+  },
+  {
+    "scope":"RW18",
+    "kind":"logging",
+    "level":"info",
+    "branch":"B0b labels disagree with measurement",
+    "cause":"Step comments are misaligned with the measured current (logging\/metadata defect)",
+    "confidence":"high",
+    "evidence":[
+      "528 steps; 1 reference discharges recovered by signature"
+    ],
+    "cannot_rule_out":[
+
+    ],
+    "next_checks":[
+      "Classify steps by measured signals, never by comment alone",
+      "Report to the data owner"
+    ],
+    "pattern":"logging",
+    "metrics":{
+      "mismatched_steps":528.0
+    }
+  },
+  {
+    "scope":"RW19",
+    "kind":"logging",
+    "level":"info",
+    "branch":"B0b labels disagree with measurement",
+    "cause":"Step comments are misaligned with the measured current (logging\/metadata defect)",
+    "confidence":"high",
+    "evidence":[
+      "495 steps; 1 reference discharges recovered by signature"
+    ],
+    "cannot_rule_out":[
+
+    ],
+    "next_checks":[
+      "Classify steps by measured signals, never by comment alone",
+      "Report to the data owner"
+    ],
+    "pattern":"logging",
+    "metrics":{
+      "mismatched_steps":495.0
+    }
+  }
+]

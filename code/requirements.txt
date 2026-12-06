@@ -1,0 +1,7 @@
+numpy>=1.24
+pandas>=2.0
+matplotlib>=3.7
+scipy>=1.10        # reads the NASA .mat files
+scikit-learn>=1.3  # optional: IsolationForest cross-check (skipped if missing)
+pytest>=7          # tests
+# streamlit>=1.30  # optional dashboard: streamlit run app.py
